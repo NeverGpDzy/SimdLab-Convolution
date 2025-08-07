@@ -8,7 +8,7 @@ void convolution_sse(const Image *src, Image *dst, const Kernel *kernel)
     const size_t height = src->height;
     const size_t channels = src->channels;
     const size_t k_size = kernel->size;
-    const size_t k_half = k_size / 2;
+    //const size_t k_half = k_size / 2;
 
     // 清空目标图像
     memset(dst->data, 0, width * height * channels * sizeof(float));
