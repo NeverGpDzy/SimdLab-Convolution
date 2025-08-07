@@ -1,0 +1,37 @@
+# 编译产物
+*.o
+*.a
+*.so
+*.exe
+main
+
+# 临时文件
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# 调试文件
+*.dSYM/
+core
+vgcore.*
+
+# 测试结果（可选，看你是否要跟踪）
+results/*.log
+results/*.txt
+
+# 大型测试图像（如果不想跟踪）
+images/*.bmp
+images/*.png
+images/*.jpg
+!images/sample.jpg  # 但保留示例图像
+
+# IDE 相关
+.vscode/
+.idea/
+*.code-workspace
+
+# 性能分析数据
+*.prof
+*.perf
+perf.data*
