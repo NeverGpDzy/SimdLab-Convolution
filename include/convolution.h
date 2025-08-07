@@ -46,6 +46,7 @@ extern const float KERNEL_SOBEL_Y_3x3[9];
 extern const float KERNEL_SHARPEN_3x3[9];
 extern const float KERNEL_EDGE_DETECT_3x3[9];
 extern const float KERNEL_BOX_BLUR_5x5[25];
+extern const float KERNEL_BOX_BLUR_3x3[9];
 extern const float KERNEL_GAUSSIAN_5x5[25];
 
 #endif // CONVOLUTION_H

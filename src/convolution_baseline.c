@@ -27,6 +27,11 @@ const float KERNEL_EDGE_DETECT_3x3[9] = {
     -1, 8, -1,
     -1, -1, -1};
 
+const float KERNEL_BOX_BLUR_3x3[9] = {
+    1.0f / 9, 1.0f / 9, 1.0f / 9,
+    1.0f / 9, 1.0f / 9, 1.0f / 9,
+    1.0f / 9, 1.0f / 9, 1.0f / 9};
+
 const float KERNEL_BOX_BLUR_5x5[25] = {
     0.04f, 0.04f, 0.04f, 0.04f, 0.04f,
     0.04f, 0.04f, 0.04f, 0.04f, 0.04f,
